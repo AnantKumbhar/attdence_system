@@ -1,0 +1,51 @@
+﻿/* Base styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: #f0f2f5;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container with glassmorphism effect */
+.container {
+    max-width: 500px;
+    margin: 100px auto;
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(12px);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    border-radius: 15px;
+    text-align: center;
+    color: #000000;
+}
+
+/* Headings */
+h2, h4 {
+    color: #333;
+}
+
+/* Gradient Button */
+.btn {
+    background: linear-gradient(90deg, #007bff, #7b2ff7, #ff0066); /* blue → purple → pink */
+    color: white;
+    padding: 12px 20px;
+    margin: 10px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.3s ease;
+    font-size: 16px;
+    font-weight: 500;
+}
+
+    /* Hover effect */
+    .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 14px rgba(0, 0, 0, 0.2);
+    }
+
+    /* Remove focus outline */
+    .btn:focus {
+        outline: none;
+    }

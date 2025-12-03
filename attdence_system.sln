@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35825.156 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "attdence_system", "attdence_system\attdence_system.csproj", "{E45A5B11-A00C-48D1-9489-8EF40F78211F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E45A5B11-A00C-48D1-9489-8EF40F78211F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E45A5B11-A00C-48D1-9489-8EF40F78211F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E45A5B11-A00C-48D1-9489-8EF40F78211F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E45A5B11-A00C-48D1-9489-8EF40F78211F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CAA8283A-7182-4C50-B5EF-AC7297080A96}
+	EndGlobalSection
+EndGlobal
